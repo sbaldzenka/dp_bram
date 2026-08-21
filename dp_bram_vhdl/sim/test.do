@@ -1,8 +1,9 @@
 -- project     : dp_bram
+-- version     : 1.0
 -- date        : 11.09.2024
 -- author      : siarhei baldzenka
 -- e-mail      : sbaldzenka@proton.me
--- description : https://github.com/sbaldzenka/dp_bram/dp_bram_vhdl
+-- description : https://github.com/sbaldzenka/dp_bram
 
 vlib work
 vmap work work
